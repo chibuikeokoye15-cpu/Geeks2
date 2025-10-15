@@ -1,0 +1,207 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: whitesmoke;
+}
+
+header {
+    background-color: rgba(10, 151, 52, 0.993);
+    height: 90px;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+nav {
+    background-color: rgb(22, 22, 22);
+    height: 40px;
+    color: white;
+}
+
+.nav-links ul {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    justify-content: center;
+    padding-top: 10px;
+
+}
+
+.nav-links ul li {
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.about-the-event {
+    padding-top: 3%;
+    margin-top: 15px;
+    background-color: white;
+    width: 86%;
+    height: 90px;
+    margin-left: 8%;
+    box-shadow: 0 0 15px rgb(177, 174, 174);
+    border-radius: 5px;
+}
+
+.about-the-event h3 {
+    color: blue;
+    margin-left: 30px;
+}
+
+.about-the-event p {
+    margin-left: 30px;
+}
+
+.Event-Schedule {
+    padding-top: 3%;
+    margin-top: 15px;
+    background-color: white;
+    width: 86%;
+    height: 250px;
+    margin-left: 8%;
+    box-shadow: 0 0 15px rgb(177, 174, 174);
+    border-radius: 8px;
+}
+
+.Event-Schedule h3 {
+    color: blue;
+    margin-left: 30px;
+}
+
+table {
+    width: 94%;
+    height: 200px;
+    margin-left: 3%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table tr td {
+    padding: 10px;
+}
+
+.section {
+    background-color: white;
+    width: 86%;
+    height: 200px;
+    margin-left: 8%;
+    box-shadow: 0 0 15px rgb(177, 174, 174);
+    border-radius: 8px;
+    margin-top: 15px;
+    padding-top: 3%;
+}
+
+.span {
+    color: blue;
+}
+
+.section h3 {
+    margin-left: 30px;
+    color: blue;
+}
+
+.section p {
+    margin-left: 30px;
+}
+
+.section-2 {
+    background-color: white;
+    width: 86%;
+    height: 580px;
+    padding-top: 3%;
+    margin-left: 8%;
+    margin-top: 15px;
+    box-shadow: 0 0 15px rgb(177, 174, 174);
+    border-radius: 8px;
+
+}
+
+.section-2 h3 {
+    margin-left: 30px;
+    color: blue;
+}
+
+.form input {
+    width: 85%;
+    height: 40px;
+    margin-left: 8%;
+    border-radius: 8px;
+}
+
+.form p {
+    margin-left: 8%;
+}
+
+.form textarea {
+    width: 85%;
+    height: 100px;
+    margin-left: 8%;
+    border-radius: 8px;
+    
+}
+
+.button button {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    width: 86%;
+    height: 30px;
+    margin-left: 8%;
+    margin-top: 30px;
+    border-radius: 8px;
+
+}
+
+@media(max-width:600px){
+
+    header{
+        height: 60px;
+    }
+
+    .nav-links ul li a{
+        font-size: 14px;
+    }
+
+    .head-section h1{
+        font-size: 20px;
+    }
+
+    .head-section p{
+        font-size: 12px;
+    }
+
+    .about-the-event h3{
+        font-size: 18px;
+    }
+
+    .about-the-event p{
+        font-size: 12px;
+    }
+
+    .Event-Schedule{
+        height: 300px;
+    }
+
+    .Event-Schedule h3{
+        font-size: 18px;
+    }
+
+    table{
+        font-size: 14px;
+    }
+
+    .section h3{
+        font-size: 18px;
+    }
+
+    .section p{
+        font-size: 14px;
+    }
+}
